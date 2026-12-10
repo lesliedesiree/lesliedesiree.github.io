@@ -1,14 +1,13 @@
 /* ==========================================================
    Leslie Plasseraud — Portfolio V3
-   Noir et blanc · Heading (Adobe Fonts) + Inter Tight
+   Noir et blanc · Anton + Inter Tight
    ========================================================== */
 
 :root {
   --bg: #F5F5F2;
   --ink: #0A0A0A;
   --mute: #6B6B67;
-  /* Remplace "heading-now" par le nom CSS de ton projet Adobe Fonts */
-  --font-display: "heading-now", "Anton", sans-serif;
+  --font-display: "Anton", sans-serif;
   --font-body: "Inter Tight", system-ui, sans-serif;
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
