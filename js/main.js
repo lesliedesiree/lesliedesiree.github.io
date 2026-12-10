@@ -1,0 +1,229 @@
+/* Leslie Plasseraud — Portfolio V3 */
+function scrollSections(root, reduced) {
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const ease = (t) => 1 - Math.pow(1 - t, 3);
+  const vh = Math.min(window.innerHeight, 900);
+  const prog = (sec) => { const r = sec.getBoundingClientRect(); return clamp(-r.top / Math.max(1, r.height - vh)); };
+  const show = (el, t, dx, dy, blur) => {
+    const e = ease(clamp(t));
+    el.style.opacity = e.toFixed(3);
+    el.style.filter = e >= 1 ? 'none' : 'blur(' + ((1 - e) * blur).toFixed(2) + 'px)';
+    el.style.transform = 'translate3d(' + ((1 - e) * dx).toFixed(1) + 'px,' + ((1 - e) * dy).toFixed(1) + 'px,0)';
+  };
+  const par = root.querySelector('#parcours');
+  if (par) {
+    const p = reduced ? 1 : prog(par);
+    const rows = par.querySelectorAll('.pr');
+    rows.forEach((row, k) => {
+      const t = (p - k * 0.27) / 0.2;
+      show(row, t, 0, 70, 16);
+      const nextT = k < rows.length - 1 ? clamp((p - (k + 1) * 0.27) / 0.2) : 0;
+      if (clamp(t) >= 1) row.style.opacity = (1 - nextT * 0.55).toFixed(3);
+    });
+    par.querySelector('.pfill').style.transform = 'scaleY(' + clamp(p / 0.74).toFixed(4) + ')';
+  }
+  const vei = root.querySelector('#veille');
+  if (vei) {
+    const p = reduced ? 1 : prog(vei);
+    vei.querySelectorAll('.vw').forEach((w, k) => show(w, (p - k * 0.035) / 0.12, 0, 30, 18));
+    vei.querySelector('.vwhy').classList.toggle('on', p > 0.3 || reduced);
+    vei.querySelectorAll('.vr').forEach((r, k) => show(r, (p - 0.38 - k * 0.12) / 0.14, 80, 0, 12));
+    vei.querySelector('.vghost').style.transform = 'translate3d(' + (10 - p * 45).toFixed(2) + '%,-50%,0)';
+  }
+}
+
+(() => {
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const clamp = (v) => Math.max(0, Math.min(1, v));
+  const vhCap = () => Math.min(window.innerHeight, 900);
+  const $ = (s) => document.querySelector(s);
+
+  /* ---------- Écran de chargement : le mot change de police ---------- */
+  const cyc = $('#cyc');
+  const fonts = [
+    ['Anton, sans-serif', 'normal'],
+    ["'Instrument Serif', serif", 'italic'],
+    ["'Archivo Black', sans-serif", 'normal'],
+    ["'Space Mono', monospace", 'normal'],
+    ["'DM Serif Display', serif", 'normal'],
+    ["'Instrument Serif', serif", 'normal'],
+  ];
+  if (cyc && !reduced) {
+    let i = 0;
+    const id = setInterval(() => {
+      i++;
+      const [family, style] = fonts[i % fonts.length];
+      cyc.style.fontFamily = family;
+      cyc.style.fontStyle = style;
+      if (i >= 13) clearInterval(id);
+    }, 115);
+  }
+
+  /* ---------- Compétences : les mots apparaissent à l'arrivée ---------- */
+  const skills = $('#competences');
+  new IntersectionObserver((entries, obs) => {
+    entries.forEach((en) => { if (en.isIntersecting) { skills.classList.add('on'); obs.disconnect(); } });
+  }, { threshold: 0.3 }).observe(skills);
+
+  /* ---------- Parcours, Veille, Contact : apparition ---------- */
+  const revealObs = new IntersectionObserver((entries) => {
+    entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('on'); revealObs.unobserve(en.target); } });
+  }, { threshold: 0.25 });
+  document.querySelectorAll('.rv').forEach((el) => revealObs.observe(el));
+
+  /* ---------- Menu ---------- */
+  const btn = $('#menuBtn');
+  const menu = $('#menu');
+  const setMenu = (open) => {
+    menu.classList.toggle('open', open);
+    btn.classList.toggle('menu-open', open);
+    btn.setAttribute('aria-expanded', String(open));
+    btn.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    document.body.style.overflow = open ? 'hidden' : '';
+  };
+  btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
+  menu.addEventListener('click', () => setMenu(false)); // clic sur le fond ou sur un onglet
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setMenu(false); });
+
+  /* ---------- Accueil : le nom occupe toute la largeur, posé en bas ---------- */
+  const hero = $('#accueil');
+  const name = $('#name');
+  const lines = [$('#l1'), $('#l2')];
+  const marker = $('#bl');
+  const fit = () => {
+    const W = hero.clientWidth;
+    lines.forEach((el) => {
+      const fs = parseFloat(getComputedStyle(el).fontSize) || 100;
+      const nat = el.scrollWidth;
+      if (nat > 0) el.style.fontSize = (fs * W / nat).toFixed(2) + 'px';
+    });
+    const gap = lines[1].getBoundingClientRect().bottom - marker.getBoundingClientRect().top;
+    name.style.marginBottom = (-gap).toFixed(1) + 'px';
+  };
+  const contactSec = $('#contact');
+  const cfit = $('.cfit');
+  const cbig = $('.cbig');
+  const fitContact = () => {
+    const fs = parseFloat(getComputedStyle(cfit).fontSize) || 100;
+    const nat = cfit.scrollWidth;
+    if (nat > 0) cfit.style.fontSize = (fs * contactSec.clientWidth / nat).toFixed(2) + 'px';
+    const gap = cfit.getBoundingClientRect().bottom - $('.cbl').getBoundingClientRect().top;
+    cbig.style.marginBottom = (-gap).toFixed(1) + 'px';
+  };
+  const fitAll = () => { fit(); fitContact(); };
+  fitAll();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => { fitAll(); setTimeout(fitAll, 60); });
+  new ResizeObserver(fitAll).observe(hero);
+
+  /* ---------- Références ---------- */
+  const about = $('#apropos');
+  const stack = $('#stack');
+  const projects = $('#projets');
+  const wraps = [...document.querySelectorAll('.wrap')];
+  const cards = wraps.map((w) => w.querySelector('.card'));
+  const tick = $('#tick');
+  const transitions = [...document.querySelectorAll('.tr-in')];
+  const pills = [btn, $('#logo')];
+
+  /* ---------- Cartes : inclinaison vers la souris ---------- */
+  if (fine && !reduced) {
+    cards.forEach((card) => {
+      const shine = card.querySelector('.shine');
+      card.addEventListener('pointermove', (e) => {
+        const r = card.getBoundingClientRect();
+        const x = (e.clientX - r.left) / r.width;
+        const y = (e.clientY - r.top) / r.height;
+        card.style.transition = 'transform 120ms ease-out';
+        card.style.transform = `rotateX(${((0.5 - y) * 16).toFixed(2)}deg) rotateY(${((x - 0.5) * 18).toFixed(2)}deg)`;
+        shine.style.setProperty('--x', (x * 100).toFixed(1) + '%');
+        shine.style.setProperty('--y', (y * 100).toFixed(1) + '%');
+      });
+      card.addEventListener('pointerleave', () => {
+        card.style.transition = 'transform 600ms cubic-bezier(0.23,1,0.32,1)';
+        card.style.transform = 'rotateX(0deg) rotateY(0deg)';
+      });
+    });
+  }
+
+  /* ---------- LP et menu : flous seulement au-dessus du contenu ---------- */
+  const overContent = (x, y) => {
+    for (const el of document.elementsFromPoint(x, y)) {
+      if (el.closest('.pill')) continue;
+      if (el.closest('.card, .glow, .ln')) return true;
+    }
+    return false;
+  };
+
+  /* ---------- Boucle d'animation liée au défilement ---------- */
+  let aboutP = -1;
+  const loop = () => {
+    const vh = vhCap();
+    const ih = window.innerHeight;
+
+    // Transition d'entrée de chaque section : du flou au net
+    transitions.forEach((sec) => {
+      const top = sec.getBoundingClientRect().top;
+      const q = clamp(1 - top / (ih * 0.8));
+      const e = 1 - Math.pow(1 - q, 3);
+      sec.style.filter = q >= 1 || reduced ? 'none' : `blur(${((1 - e) * 12).toFixed(2)}px)`;
+      sec.style.opacity = reduced ? '1' : (0.2 + 0.8 * e).toFixed(3);
+    });
+
+    // Accueil : le nom s'estompe en remontant
+    if (!reduced) {
+      const r = hero.getBoundingClientRect();
+      const t = clamp(-r.top / Math.max(1, r.height));
+      name.style.opacity = (1 - t * 0.8).toFixed(3);
+      name.style.transform = `translateY(${(t * -60).toFixed(1)}px)`;
+    }
+
+    // À propos : le texte avance vers l'horizon
+    {
+      const r = about.getBoundingClientRect();
+      const range = r.height - vh;
+      const target = reduced ? 0.42 : clamp(-r.top / range);
+      aboutP = aboutP < 0 ? target : aboutP + (target - aboutP) * 0.12;
+      const y = vh * 1.05 - aboutP * (stack.offsetHeight + vh * 1.1);
+      stack.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
+      if (r.bottom > 0 && r.top < ih) {
+        for (const ln of stack.children) {
+          const b = ln.getBoundingClientRect();
+          const near = clamp((b.top + b.height / 2 - vh * 0.5) / (vh * 0.6));
+          ln.style.opacity = (1 - near * 0.6).toFixed(3);
+          ln.style.filter = near > 0.05 ? `blur(${(near * 4).toFixed(2)}px)` : 'none';
+        }
+      }
+    }
+
+    // Projets : cartes empilées
+    {
+      const st = vh / 2 - 250;
+      wraps.forEach((w, k) => {
+        const d = w.getBoundingClientRect().top - st;
+        const inc = clamp(d / (vh * 0.9));
+        const cover = k < wraps.length - 1 ? clamp(1 - (wraps[k + 1].getBoundingClientRect().top - st) / (vh * 0.9)) : 0;
+        if (!reduced) {
+          w.style.filter = `brightness(${(1 - inc * 0.25 - cover * 0.25).toFixed(3)})`;
+          w.style.transform = `scale(${(1 - cover * 0.06).toFixed(4)})`;
+        }
+      });
+      const r = projects.getBoundingClientRect();
+      const p = clamp(-r.top / Math.max(1, r.height - vh));
+      const rail = tick.parentElement.getBoundingClientRect().height - 56;
+      tick.style.transform = `translateY(${(p * rail).toFixed(1)}px)`;
+      tick.parentElement.style.opacity = r.top < ih * 0.5 && r.bottom > ih * 0.5 ? '1' : '0';
+    }
+
+    // Parcours et Veille : apparitions liées au défilement
+    scrollSections(document, reduced);
+
+    // Navigation lisible
+    const menuOpen = menu.classList.contains('open');
+    pills[0].classList.toggle('blurred', !menuOpen && overContent(40, 36));
+    pills[1].classList.toggle('blurred', !menuOpen && overContent(window.innerWidth / 2, 36));
+
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+})();
