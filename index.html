@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leslie Plasseraud — Portfolio</title>
+  <meta name="description" content="Portfolio de Leslie Plasseraud, étudiante en BTS SIO option SLAM à My Digital School Paris.">
+
+  <!--
+    POLICE HEADING (Adobe Fonts)
+    1. Sur fonts.adobe.com, crée un « Projet web » avec la famille Heading.
+    2. Remplace XXXXXXX ci-dessous par l'identifiant de ton projet.
+    3. Dans css/style.css, mets le nom CSS donné par Adobe dans --font-display.
+  -->
+  <link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css">
+
+  <!-- Polices Google : Anton (secours de Heading), Inter Tight (texte), polices de l'écran de chargement -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=Archivo+Black&family=Space+Mono:wght@700&family=DM+Serif+Display&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Écran de chargement -->
+  <div class="loader" aria-hidden="true"><span id="cyc">Portfolio</span></div>
+
+  <!-- Navigation -->
+  <button class="pill menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+    <span class="ic" aria-hidden="true"><i></i><i></i></span>
+  </button>
+  <a class="pill logo" id="logo" href="#accueil" aria-label="Leslie Plasseraud, accueil">LP</a>
+
+  <nav class="ov" id="menu" aria-label="Menu principal">
+      <a class="mi" href="#apropos" style="--i:0"><span class="rl"><span>À propos</span><span aria-hidden="true">À propos</span></span></a>
+      <a class="mi" href="#projets" style="--i:1"><span class="rl"><span>Projets</span><span aria-hidden="true">Projets</span></span></a>
+      <a class="mi" href="#competences" style="--i:2"><span class="rl"><span>Compétences</span><span aria-hidden="true">Compétences</span></span></a>
+      <a class="mi" href="#parcours" style="--i:3"><span class="rl"><span>Parcours</span><span aria-hidden="true">Parcours</span></span></a>
+      <a class="mi" href="#veille" style="--i:4"><span class="rl"><span>Veille</span><span aria-hidden="true">Veille</span></span></a>
+      <a class="mi" href="#contact" style="--i:5"><span class="rl"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
+  </nav>
+
+  <main>
+    <!-- Accueil -->
+    <section id="accueil" class="hero">
+      <h1 class="name" id="name" aria-label="Leslie Plasseraud">
+        <span class="w" id="l1" aria-hidden="true" style="--d:1900ms"><span class="c" style="--i:0">L</span><span class="c" style="--i:1">e</span><span class="c" style="--i:2">s</span><span class="c" style="--i:3">l</span><span class="c" style="--i:4">i</span><span class="c" style="--i:5">e</span></span>
+        <span class="w" id="l2" aria-hidden="true" style="--d:2100ms"><span class="c" style="--i:0">P</span><span class="c" style="--i:1">l</span><span class="c" style="--i:2">a</span><span class="c" style="--i:3">s</span><span class="c" style="--i:4">s</span><span class="c" style="--i:5">e</span><span class="c" style="--i:6">r</span><span class="c" style="--i:7">a</span><span class="c" style="--i:8">u</span><span class="c" style="--i:9">d</span><span class="bl" id="bl"></span></span>
+      </h1>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="about tr-in">
+      <div class="about-stage">
+        <p class="sr-only">Passionate, creative, and always curious, I am a motivated person who enjoys taking on new challenges and bringing ideas to life. Through my projects, I aim to combine creativity, attention to detail, and dedication to create meaningful work that reflects my personality and vision. This portfolio is an opportunity to showcase my journey, skills, creativity, and the projects that represent my work.</p>
+        <div class="plane" aria-hidden="true">
+          <div class="stack" id="stack">
+            <div class="g ln">Passionate, creative,</div>
+            <div class="g ln">and always curious,</div>
+            <div class="g ln">I am a motivated person</div>
+            <div class="g ln">who enjoys taking on</div>
+            <div class="g ln">new challenges</div>
+            <div class="g ln">and bringing ideas to life.</div>
+            <div class="g ln">Through my projects,</div>
+            <div class="g ln">I aim to combine creativity,</div>
+            <div class="g ln">attention to detail,</div>
+            <div class="g ln">and dedication</div>
+            <div class="g ln">to create meaningful work</div>
+            <div class="g ln">that reflects my personality</div>
+            <div class="g ln">and vision.</div>
+            <div class="g ln">This portfolio is</div>
+            <div class="g ln">an opportunity to showcase</div>
+            <div class="g ln">my journey, skills,</div>
+            <div class="g ln">creativity, and the projects</div>
+            <div class="g ln">that represent my work.</div>
+          </div>
+        </div>
+        <p class="label">À propos</p>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="projets" class="projects tr-in">
+      <div class="projects-ui" aria-hidden="true">
+        <p class="label">Projets</p>
+        <div class="rail"><span class="tick" id="tick"></span></div>
+      </div>
+      <h2 class="sr-only">Projets</h2>
+      <div class="wrap" style="--z:1">
+        <div class="glow g0" aria-hidden="true"></div>
+        <article class="card g0">
+          <span class="shine" aria-hidden="true"></span>
+          <span class="badge">2026</span>
+          <div class="card-txt">
+            <p class="card-kind">Projet 01 · Maquette UI/UX</p>
+            <h3 class="card-title">The Style Archivist</h3>
+          </div>
+        </article>
+      </div>
+      <div class="wrap" style="--z:2">
+        <div class="glow g1" aria-hidden="true"></div>
+        <article class="card g1">
+          <span class="shine" aria-hidden="true"></span>
+          <span class="badge">2026</span>
+          <div class="card-txt">
+            <p class="card-kind">Projet 02 · E-commerce mode</p>
+            <h3 class="card-title">Curated Garment</h3>
+          </div>
+        </article>
+      </div>
+      <div class="wrap" style="--z:3">
+        <div class="glow g2" aria-hidden="true"></div>
+        <article class="card g2">
+          <span class="shine" aria-hidden="true"></span>
+          <span class="badge">À venir</span>
+          <div class="card-txt">
+            <p class="card-kind">Projet 03 · Site web</p>
+            <h3 class="card-title">Deftones Discovery</h3>
+          </div>
+        </article>
+      </div>
+      <div class="wrap" style="--z:4">
+        <div class="glow g3" aria-hidden="true"></div>
+        <article class="card g3">
+          <span class="shine" aria-hidden="true"></span>
+          <span class="badge">2026</span>
+          <div class="card-txt">
+            <p class="card-kind">Projet 04 · Étude de marché</p>
+            <h3 class="card-title">Benchmark IA</h3>
+          </div>
+        </article>
+      </div>
+      <div class="wrap" style="--z:5">
+        <div class="glow g4" aria-hidden="true"></div>
+        <article class="card g4">
+          <span class="shine" aria-hidden="true"></span>
+          <span class="badge">2026</span>
+          <div class="card-txt">
+            <p class="card-kind">Projet 05 · Site web</p>
+            <h3 class="card-title">Portfolio</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Compétences -->
+    <section id="competences" class="skills tr-in">
+      <h2 class="label">Compétences</h2>
+      <div class="band b1">
+        <p class="bt"><span class="bn">SLAM</span><span class="bs">Développement d’applications</span></p>
+        <div class="mq">
+          <div class="row">
+            <ul class="tr" aria-label="Compétences SLAM"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Framework MVC</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">API REST</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Tests unitaires</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Framework MVC</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">API REST</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Tests unitaires</li><li class="sep" aria-hidden="true"></li></ul>
+          </div>
+        </div>
+      </div>
+      <div class="band b2">
+        <p class="bt"><span class="bn">SISR</span><span class="bs">Infrastructure et réseaux</span></p>
+        <div class="mq">
+          <div class="row">
+            <ul class="tr" aria-label="Compétences SISR"><li class="sk" style="--i:0">Réseaux TCP/IP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routage · Commutation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualisation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Pare-feu</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersécurité</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Supervision</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Scripts Bash · PowerShell</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Sauvegarde</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">Réseaux TCP/IP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routage · Commutation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualisation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Pare-feu</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersécurité</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Supervision</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Scripts Bash · PowerShell</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Sauvegarde</li><li class="sep" aria-hidden="true"></li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<section id="parcours" class="parcours">
+<div class="pstage">
+<h2 class="label">Parcours</h2>
+<div class="pbar" aria-hidden="true"><span class="pfill"></span></div>
+<ol class="plist">
+<li class="pr" data-k="0">
+<span class="py">2026 — 2028</span>
+<span class="pt"><span class="pn"><span class="rl"><span>BTS SIO option SLAM</span><span aria-hidden="true">BTS SIO option SLAM</span></span></span><span class="pp">My Digital School Paris · en alternance</span></span>
+<span class="ps">En cours</span>
+</li>
+<li class="pr" data-k="1">
+<span class="py">2025</span>
+<span class="pt"><span class="pn"><span class="rl"><span>Licence informatique (L1)</span><span aria-hidden="true">Licence informatique (L1)</span></span></span><span class="pp">Université de Poitiers</span></span>
+<span class="ps"></span>
+</li>
+<li class="pr" data-k="2">
+<span class="py">2023 — 2025</span>
+<span class="pt"><span class="pn"><span class="rl"><span>BTS GPME</span><span aria-hidden="true">BTS GPME</span></span></span><span class="pp">Sainte Marthe Chavagnes, Angoulême</span></span>
+<span class="ps">Diplôme obtenu</span>
+</li>
+</ol>
+</div>
+</section>
+
+<section id="veille" class="veille">
+<div class="vstage">
+<h2 class="label">Veille</h2>
+<p class="vghost" aria-hidden="true">Veille · Veille · Veille ·</p>
+<div class="vin">
+<p class="vtopic" aria-label="L’IA générative au service des développeurs"><span class="vw" data-k="0">L’IA</span> <span class="vw" data-k="1">générative</span> <span class="vw" data-k="2">au</span> <span class="vw" data-k="3">service</span> <span class="vw" data-k="4">des</span> <span class="vw" data-k="5">développeurs</span> </p>
+<p class="vwhy">Je suis l’évolution des outils d’IA qui écrivent, testent et sécurisent le code, et ce qu’ils changent au métier de développeur. Un sujet que j’ai commencé à creuser avec mon benchmark du marché de l’IA.</p>
+<ul class="vlist">
+<li class="vr" data-k="0"><a href="https://www.blogdumoderateur.com/comment-developpeurs-codent-ia-2026/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>Comment les développeurs codent avec l’IA en 2026</span><span aria-hidden="true">Comment les développeurs codent avec l’IA en 2026</span></span></span><span class="vs">Blog du Modérateur <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="1"><a href="https://www.idlen.io/fr/news/ia-generative-revolution-developpeurs-2026/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>IA générative : la révolution silencieuse du quotidien des développeurs</span><span aria-hidden="true">IA générative : la révolution silencieuse du quotidien des développeurs</span></span></span><span class="vs">Idlen <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="2"><a href="https://www.ecole.cube.fr/blog/meilleurs-outils-ia-developpeurs" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>Meilleurs outils IA pour les développeurs : le classement 2026</span><span aria-hidden="true">Meilleurs outils IA pour les développeurs : le classement 2026</span></span></span><span class="vs">École Cube <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="3"><a href="https://www.blogdumoderateur.com/ia-copilote-code-developpement-web-nouvelle-ere/" class="va" target="_blank" rel="noopener"><span class="vd">2025</span><span class="vt"><span class="rl"><span>« Un seul développeur peut piloter une constellation d’agents de code »</span><span aria-hidden="true">« Un seul développeur peut piloter une constellation d’agents de code »</span></span></span><span class="vs">Blog du Modérateur <span class="varr" aria-hidden="true">↗</span></span></a></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="contact" class="contact rv">
+<h2 class="label">Contact</h2>
+<div class="cin">
+<a class="cmail" href="mailto:plasseraudleslie@gmail.com" style="--i:0"><span class="rl"><span>plasseraudleslie@gmail.com</span><span aria-hidden="true">plasseraudleslie@gmail.com</span></span></a>
+<ul class="clinks">
+<li style="--i:1"><a href="#"><span class="rl"><span>LinkedIn</span><span aria-hidden="true">LinkedIn</span></span></a></li>
+<li style="--i:2"><a href="#"><span class="rl"><span>GitHub</span><span aria-hidden="true">GitHub</span></span></a></li>
+<li style="--i:3"><a href="#"><span class="rl"><span>Mon CV</span><span aria-hidden="true">Mon CV</span></span></a></li>
+</ul>
+</div>
+<p class="cbig" aria-label="Écrivez-moi"><span class="cfit" aria-hidden="true">Écrivez-moi<span class="cbl"></span></span></p>
+<p class="cfoot"><span>© 2026 Leslie Plasseraud</span><span>BTS SIO option SLAM · Paris</span></p>
+</section>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
