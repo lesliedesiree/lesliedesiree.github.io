@@ -11,15 +11,6 @@ js/main.js        animations : chargement, menu, défilement, cartes
 assets/grunge.jpg texture du texte de l'À propos
 ```
 
-## Activer la police Heading (Adobe Fonts)
-
-1. Sur fonts.adobe.com, ajoute **Heading** à un **projet web**.
-2. Dans ce projet, ajoute l'adresse où ton site sera publié (ex. `tonpseudo.github.io`) et `localhost` pour tester.
-3. Dans `index.html`, remplace `XXXXXXX` dans `https://use.typekit.net/XXXXXXX.css` par l'identifiant de ton projet.
-4. Dans `css/style.css`, remplace `"heading-now"` dans `--font-display` par le nom CSS qu'Adobe affiche pour Heading.
-
-Tant que ce n'est pas fait, le site utilise **Anton** à la place.
-
 ## Tester en local
 
 Ouvre `index.html` dans ton navigateur, ou lance un petit serveur depuis le dossier :
@@ -34,7 +25,7 @@ puis va sur http://localhost:8000.
 
 1. Crée un dépôt GitHub et envoie-y le contenu de ce dossier.
 2. Dans le dépôt : Settings → Pages → Source : branche `main`, dossier `/ (root)`.
-3. Ajoute l'adresse obtenue à ton projet web Adobe Fonts (étape 2 ci-dessus).
+3. Le site est en ligne sur https://lesliedesiree.github.io.
 
 ## À compléter
 
