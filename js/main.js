@@ -22,14 +22,13 @@ function scrollSections(root, reduced) {
     });
     par.querySelector('.pfill').style.transform = 'scaleY(' + clamp(p / 0.74).toFixed(4) + ')';
   }
-  const vei = root.querySelector('#veille');
-  if (vei) {
+  root.querySelectorAll('.veille').forEach((vei) => {
     const p = reduced ? 1 : prog(vei);
     vei.querySelectorAll('.vw').forEach((w, k) => show(w, (p - k * 0.035) / 0.12, 0, 30, 18));
     vei.querySelector('.vwhy').classList.toggle('on', p > 0.3 || reduced);
     vei.querySelectorAll('.vr').forEach((r, k) => show(r, (p - 0.38 - k * 0.12) / 0.14, 80, 0, 12));
     vei.querySelector('.vghost').style.transform = 'translate3d(' + (10 - p * 45).toFixed(2) + '%,-50%,0)';
-  }
+  });
 }
 
 (() => {
@@ -79,7 +78,7 @@ function scrollSections(root, reduced) {
     menu.classList.toggle('open', open);
     btn.classList.toggle('menu-open', open);
     btn.setAttribute('aria-expanded', String(open));
-    btn.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+    btn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
     document.body.style.overflow = open ? 'hidden' : '';
   };
   btn.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
@@ -122,7 +121,6 @@ function scrollSections(root, reduced) {
   const projects = $('#projets');
   const wraps = [...document.querySelectorAll('.wrap')];
   const cards = wraps.map((w) => w.querySelector('.card'));
-  const tick = $('#tick');
   const transitions = [...document.querySelectorAll('.tr-in')];
   const pills = [btn, $('#logo')];
 
@@ -155,6 +153,57 @@ function scrollSections(root, reduced) {
     return false;
   };
 
+  /* ---------- Indicateur de défilement : création des graduations ---------- */
+  const ruler = $('#ruler');
+  const rticks = $('#rticks');
+  const rptr = $('#rptr');
+  const rnum = $('#rnum');
+  for (let k = 0; k < 36; k++) rticks.appendChild(document.createElement('i'));
+  const ticks = [...rticks.children];
+  let lastP = -1;
+
+  /* ---------- Veilles : articles mis à jour automatiquement ---------- */
+  // Le fichier data/veille.json est régénéré chaque jour par GitHub Actions
+  // (.github/workflows/veille.yml). En cas d'échec, les articles écrits dans la page restent affichés.
+  const fmtDate = (iso) => {
+    const d = new Date(iso);
+    return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+  };
+  const buildRow = (it, k) => {
+    const li = document.createElement('li');
+    li.className = 'vr';
+    li.dataset.k = k;
+    li.innerHTML = '<a class="va" target="_blank" rel="noopener"><span class="vd"></span><span class="vt"><span class="rl"><span></span><span aria-hidden="true"></span></span></span><span class="vs"><span class="vsn"></span> <span class="varr" aria-hidden="true">↗</span></span></a>';
+    const a = li.querySelector('a');
+    a.href = it.url;
+    li.querySelector('.vd').textContent = fmtDate(it.date);
+    li.querySelectorAll('.rl > span').forEach((s) => { s.textContent = it.title; });
+    li.querySelector('.vsn').textContent = it.source;
+    return li;
+  };
+  const sources = [
+    'https://raw.githubusercontent.com/lesliedesiree/lesliedesiree.github.io/main/data/veille.json',
+    'data/veille.json',
+  ];
+  (async () => {
+    for (const url of sources) {
+      try {
+        const res = await fetch(url + '?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) continue;
+        const data = await res.json();
+        document.querySelectorAll('.vlist[data-feed]').forEach((ul) => {
+          const items = (data.veilles && data.veilles[ul.dataset.feed]) || [];
+          const ok = items.filter((it) => it && it.title && /^https?:\/\//.test(it.url)).slice(0, 4);
+          if (ok.length < 2) return;
+          ul.replaceChildren(...ok.map(buildRow));
+        });
+        const when = fmtDate(data.updated);
+        if (when) document.querySelectorAll('.vupd').forEach((el) => { el.textContent = 'Updated ' + when; });
+        return;
+      } catch (e) { /* on essaie la source suivante */ }
+    }
+  })();
+
   /* ---------- Boucle d'animation liée au défilement ---------- */
   let aboutP = -1;
   const loop = () => {
@@ -184,7 +233,8 @@ function scrollSections(root, reduced) {
       const range = r.height - vh;
       const target = reduced ? 0.42 : clamp(-r.top / range);
       aboutP = aboutP < 0 ? target : aboutP + (target - aboutP) * 0.12;
-      const y = vh * 1.05 - aboutP * (stack.offsetHeight + vh * 1.1);
+      // La course s'arrête quand la dernière ligne atteint le milieu de l'écran (pas de vide à la fin)
+      const y = vh * 1.05 - aboutP * (stack.offsetHeight + vh * 1.1) * (innerWidth < 700 ? 0.62 : 0.72);
       stack.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0)`;
       if (r.bottom > 0 && r.top < ih) {
         for (const ln of stack.children) {
@@ -198,7 +248,7 @@ function scrollSections(root, reduced) {
 
     // Projets : cartes empilées
     {
-      const st = vh / 2 - 250;
+      const st = parseFloat(getComputedStyle(wraps[0]).top) || 0;
       wraps.forEach((w, k) => {
         const d = w.getBoundingClientRect().top - st;
         const inc = clamp(d / (vh * 0.9));
@@ -208,15 +258,25 @@ function scrollSections(root, reduced) {
           w.style.transform = `scale(${(1 - cover * 0.06).toFixed(4)})`;
         }
       });
-      const r = projects.getBoundingClientRect();
-      const p = clamp(-r.top / Math.max(1, r.height - vh));
-      const rail = tick.parentElement.getBoundingClientRect().height - 56;
-      tick.style.transform = `translateY(${(p * rail).toFixed(1)}px)`;
-      tick.parentElement.style.opacity = r.top < ih * 0.5 && r.bottom > ih * 0.5 ? '1' : '0';
     }
 
     // Parcours et Veille : apparitions liées au défilement
     scrollSections(document, reduced);
+
+    // Indicateur de défilement : graduations + pourcentage
+    {
+      const se = document.scrollingElement || document.documentElement;
+      const max = Math.max(1, se.scrollHeight - ih);
+      const p = clamp(window.scrollY / max);
+      if (p !== lastP) {
+        lastP = p;
+        const n = Math.round(p * (ticks.length - 1));
+        ticks.forEach((t, k) => t.classList.toggle('on', k <= n));
+        rptr.style.transform = `translateY(${(p * rticks.clientHeight - 0.5 * rptr.offsetHeight).toFixed(1)}px)`;
+        rnum.textContent = Math.round(p * 100);
+      }
+      ruler.classList.toggle('on', window.scrollY > vh * 0.5 && !menu.classList.contains('open'));
+    }
 
     // Navigation lisible
     const menuOpen = menu.classList.contains('open');
