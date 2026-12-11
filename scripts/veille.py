@@ -26,7 +26,7 @@ SECU = re.compile(r"(?i)\b(security|vulnerabilit\w*|exploit\w*|attack\w*|CVE-\d|
 
 VEILLES = {
     "ia": [
-        {"name": "GitHub Blog", "url": "https://github.blog/ai-and-ml/feed/", "filter": None},
+        {"name": "GitHub Blog", "url": "https://github.blog/ai-and-ml/feed/", "filter": IA},
         {"name": "Stack Overflow", "url": "https://stackoverflow.blog/feed/", "filter": IA},
         {"name": "JetBrains", "url": "https://blog.jetbrains.com/feed/", "filter": IA},
         {"name": "InfoQ", "url": "https://feed.infoq.com/ai-ml-data-eng/", "filter": IA},
