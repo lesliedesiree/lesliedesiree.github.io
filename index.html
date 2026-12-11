@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Leslie Plasseraud — Portfolio</title>
-  <meta name="description" content="Portfolio de Leslie Plasseraud, étudiante en BTS SIO option SLAM à My Digital School Paris.">
+  <meta name="description" content="Portfolio of Leslie Plasseraud, BTS SIO (SLAM) student at My Digital School Paris.">
 
   <!-- Polices Google : Anton (titres), Inter Tight (texte), polices de l'écran de chargement -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,19 +19,25 @@
   <div class="loader" aria-hidden="true"><span id="cyc">Portfolio</span></div>
 
   <!-- Navigation -->
-  <button class="pill menu-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+  <button class="pill menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
     <span class="ic" aria-hidden="true"><i></i><i></i></span>
   </button>
-  <a class="pill logo" id="logo" href="#accueil" aria-label="Leslie Plasseraud, accueil">LP</a>
+  <a class="pill logo" id="logo" href="#accueil" aria-label="Leslie Plasseraud, home">LP</a>
 
-  <nav class="ov" id="menu" aria-label="Menu principal">
-      <a class="mi" href="#apropos" style="--i:0"><span class="rl"><span>À propos</span><span aria-hidden="true">À propos</span></span></a>
-      <a class="mi" href="#projets" style="--i:1"><span class="rl"><span>Projets</span><span aria-hidden="true">Projets</span></span></a>
-      <a class="mi" href="#competences" style="--i:2"><span class="rl"><span>Compétences</span><span aria-hidden="true">Compétences</span></span></a>
-      <a class="mi" href="#parcours" style="--i:3"><span class="rl"><span>Parcours</span><span aria-hidden="true">Parcours</span></span></a>
-      <a class="mi" href="#veille" style="--i:4"><span class="rl"><span>Veille</span><span aria-hidden="true">Veille</span></span></a>
+  <nav class="ov" id="menu" aria-label="Main menu">
+      <a class="mi" href="#apropos" style="--i:0"><span class="rl"><span>About</span><span aria-hidden="true">About</span></span></a>
+      <a class="mi" href="#projets" style="--i:1"><span class="rl"><span>Projects</span><span aria-hidden="true">Projects</span></span></a>
+      <a class="mi" href="#competences" style="--i:2"><span class="rl"><span>Skills</span><span aria-hidden="true">Skills</span></span></a>
+      <a class="mi" href="#parcours" style="--i:3"><span class="rl"><span>Education</span><span aria-hidden="true">Education</span></span></a>
+      <a class="mi" href="#veille" style="--i:4"><span class="rl"><span>Tech watch</span><span aria-hidden="true">Tech watch</span></span></a>
       <a class="mi" href="#contact" style="--i:5"><span class="rl"><span>Contact</span><span aria-hidden="true">Contact</span></span></a>
   </nav>
+
+  <!-- Indicateur de défilement -->
+  <div class="ruler" id="ruler" aria-hidden="true">
+    <div class="rticks" id="rticks"></div>
+    <span class="rptr" id="rptr"><i></i><b id="rnum">0</b></span>
+  </div>
 
   <main>
     <!-- Accueil -->
@@ -68,24 +74,23 @@
             <div class="g ln">that represent my work.</div>
           </div>
         </div>
-        <p class="label">À propos</p>
+        <p class="label">About</p>
       </div>
     </section>
 
     <!-- Projets -->
     <section id="projets" class="projects tr-in">
       <div class="projects-ui" aria-hidden="true">
-        <p class="label">Projets</p>
-        <div class="rail"><span class="tick" id="tick"></span></div>
+        <p class="label">Projects</p>
       </div>
-      <h2 class="sr-only">Projets</h2>
+      <h2 class="sr-only">Projects</h2>
       <div class="wrap" style="--z:1">
         <div class="glow g0" aria-hidden="true"></div>
         <article class="card g0">
           <span class="shine" aria-hidden="true"></span>
           <span class="badge">2026</span>
           <div class="card-txt">
-            <p class="card-kind">Projet 01 · Maquette UI/UX</p>
+            <p class="card-kind">Project 01 · UI/UX mockup</p>
             <h3 class="card-title">The Style Archivist</h3>
           </div>
         </article>
@@ -96,7 +101,7 @@
           <span class="shine" aria-hidden="true"></span>
           <span class="badge">2026</span>
           <div class="card-txt">
-            <p class="card-kind">Projet 02 · E-commerce mode</p>
+            <p class="card-kind">Project 02 · Fashion e-commerce</p>
             <h3 class="card-title">Curated Garment</h3>
           </div>
         </article>
@@ -105,9 +110,9 @@
         <div class="glow g2" aria-hidden="true"></div>
         <article class="card g2">
           <span class="shine" aria-hidden="true"></span>
-          <span class="badge">À venir</span>
+          <span class="badge">Upcoming</span>
           <div class="card-txt">
-            <p class="card-kind">Projet 03 · Site web</p>
+            <p class="card-kind">Project 03 · Website</p>
             <h3 class="card-title">Deftones Discovery</h3>
           </div>
         </article>
@@ -118,8 +123,8 @@
           <span class="shine" aria-hidden="true"></span>
           <span class="badge">2026</span>
           <div class="card-txt">
-            <p class="card-kind">Projet 04 · Étude de marché</p>
-            <h3 class="card-title">Benchmark IA</h3>
+            <p class="card-kind">Project 04 · Market research</p>
+            <h3 class="card-title">AI Benchmark</h3>
           </div>
         </article>
       </div>
@@ -129,7 +134,7 @@
           <span class="shine" aria-hidden="true"></span>
           <span class="badge">2026</span>
           <div class="card-txt">
-            <p class="card-kind">Projet 05 · Site web</p>
+            <p class="card-kind">Project 05 · Website</p>
             <h3 class="card-title">Portfolio</h3>
           </div>
         </article>
@@ -138,22 +143,22 @@
 
     <!-- Compétences -->
     <section id="competences" class="skills tr-in">
-      <h2 class="label">Compétences</h2>
+      <h2 class="label">Skills</h2>
       <div class="band b1">
-        <p class="bt"><span class="bn">SLAM</span><span class="bs">Développement d’applications</span></p>
+        <p class="bt"><span class="bn">SLAM</span><span class="bs">Application development</span></p>
         <div class="mq">
           <div class="row">
-            <ul class="tr" aria-label="Compétences SLAM"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Framework MVC</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">API REST</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Tests unitaires</li><li class="sep" aria-hidden="true"></li></ul>
-            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Framework MVC</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">API REST</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Tests unitaires</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-label="SLAM skills"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">MVC frameworks</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">REST APIs</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Unit testing</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">PHP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">SQL · MySQL</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Java</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">C#</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">JavaScript</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">HTML · CSS</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">Python</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">MVC frameworks</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">REST APIs</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Git · GitHub</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">UML · Merise</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Unit testing</li><li class="sep" aria-hidden="true"></li></ul>
           </div>
         </div>
       </div>
       <div class="band b2">
-        <p class="bt"><span class="bn">SISR</span><span class="bs">Infrastructure et réseaux</span></p>
+        <p class="bt"><span class="bn">SISR</span><span class="bs">Infrastructure &amp; networks</span></p>
         <div class="mq">
           <div class="row">
-            <ul class="tr" aria-label="Compétences SISR"><li class="sk" style="--i:0">Réseaux TCP/IP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routage · Commutation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualisation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Pare-feu</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersécurité</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Supervision</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Scripts Bash · PowerShell</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Sauvegarde</li><li class="sep" aria-hidden="true"></li></ul>
-            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">Réseaux TCP/IP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routage · Commutation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualisation</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Pare-feu</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersécurité</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Supervision</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Scripts Bash · PowerShell</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Sauvegarde</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-label="SISR skills"><li class="sk" style="--i:0">TCP/IP networking</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routing · Switching</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualization</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Firewalls</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersecurity</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Monitoring</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Bash · PowerShell scripting</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Backup</li><li class="sep" aria-hidden="true"></li></ul>
+            <ul class="tr" aria-hidden="true"><li class="sk" style="--i:0">TCP/IP networking</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:1">Routing · Switching</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:2">Windows Server</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:3">Active Directory</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:4">Linux</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:5">Virtualization</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:6">DNS · DHCP</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:7">Firewalls</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:8">Cybersecurity</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:9">Monitoring</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:10">Bash · PowerShell scripting</li><li class="sep" aria-hidden="true"></li><li class="sk" style="--i:11">Backup</li><li class="sep" aria-hidden="true"></li></ul>
           </div>
         </div>
       </div>
@@ -161,23 +166,23 @@
 
 <section id="parcours" class="parcours">
 <div class="pstage">
-<h2 class="label">Parcours</h2>
+<h2 class="label">Education</h2>
 <div class="pbar" aria-hidden="true"><span class="pfill"></span></div>
 <ol class="plist">
 <li class="pr" data-k="0">
 <span class="py">2026 — 2028</span>
-<span class="pt"><span class="pn"><span class="rl"><span>BTS SIO option SLAM</span><span aria-hidden="true">BTS SIO option SLAM</span></span></span><span class="pp">My Digital School Paris · en alternance</span></span>
-<span class="ps">En cours</span>
+<span class="pt"><span class="pn"><span class="rl"><span>BTS SIO (SLAM track)</span><span aria-hidden="true">BTS SIO (SLAM track)</span></span></span><span class="pp">My Digital School Paris · work-study</span></span>
+<span class="ps">In progress</span>
 </li>
 <li class="pr" data-k="1">
 <span class="py">2025</span>
-<span class="pt"><span class="pn"><span class="rl"><span>Licence informatique (L1)</span><span aria-hidden="true">Licence informatique (L1)</span></span></span><span class="pp">Université de Poitiers</span></span>
+<span class="pt"><span class="pn"><span class="rl"><span>Bachelor’s in Computer Science (year 1)</span><span aria-hidden="true">Bachelor’s in Computer Science (year 1)</span></span></span><span class="pp">University of Poitiers</span></span>
 <span class="ps"></span>
 </li>
 <li class="pr" data-k="2">
 <span class="py">2023 — 2025</span>
 <span class="pt"><span class="pn"><span class="rl"><span>BTS GPME</span><span aria-hidden="true">BTS GPME</span></span></span><span class="pp">Sainte Marthe Chavagnes, Angoulême</span></span>
-<span class="ps">Diplôme obtenu</span>
+<span class="ps">Graduated</span>
 </li>
 </ol>
 </div>
@@ -185,16 +190,35 @@
 
 <section id="veille" class="veille">
 <div class="vstage">
-<h2 class="label">Veille</h2>
-<p class="vghost" aria-hidden="true">Veille · Veille · Veille ·</p>
+<h2 class="label">Tech watch · 1/2</h2>
+<p class="vupd" data-upd="ia"></p>
+<p class="vghost" aria-hidden="true">Watch · Watch · Watch ·</p>
 <div class="vin">
-<p class="vtopic" aria-label="L’IA générative au service des développeurs"><span class="vw" data-k="0">L’IA</span> <span class="vw" data-k="1">générative</span> <span class="vw" data-k="2">au</span> <span class="vw" data-k="3">service</span> <span class="vw" data-k="4">des</span> <span class="vw" data-k="5">développeurs</span> </p>
-<p class="vwhy">Je suis l’évolution des outils d’IA qui écrivent, testent et sécurisent le code, et ce qu’ils changent au métier de développeur. Un sujet que j’ai commencé à creuser avec mon benchmark du marché de l’IA.</p>
-<ul class="vlist">
-<li class="vr" data-k="0"><a href="https://www.blogdumoderateur.com/comment-developpeurs-codent-ia-2026/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>Comment les développeurs codent avec l’IA en 2026</span><span aria-hidden="true">Comment les développeurs codent avec l’IA en 2026</span></span></span><span class="vs">Blog du Modérateur <span class="varr" aria-hidden="true">↗</span></span></a></li>
-<li class="vr" data-k="1"><a href="https://www.idlen.io/fr/news/ia-generative-revolution-developpeurs-2026/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>IA générative : la révolution silencieuse du quotidien des développeurs</span><span aria-hidden="true">IA générative : la révolution silencieuse du quotidien des développeurs</span></span></span><span class="vs">Idlen <span class="varr" aria-hidden="true">↗</span></span></a></li>
-<li class="vr" data-k="2"><a href="https://www.ecole.cube.fr/blog/meilleurs-outils-ia-developpeurs" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>Meilleurs outils IA pour les développeurs : le classement 2026</span><span aria-hidden="true">Meilleurs outils IA pour les développeurs : le classement 2026</span></span></span><span class="vs">École Cube <span class="varr" aria-hidden="true">↗</span></span></a></li>
-<li class="vr" data-k="3"><a href="https://www.blogdumoderateur.com/ia-copilote-code-developpement-web-nouvelle-ere/" class="va" target="_blank" rel="noopener"><span class="vd">2025</span><span class="vt"><span class="rl"><span>« Un seul développeur peut piloter une constellation d’agents de code »</span><span aria-hidden="true">« Un seul développeur peut piloter une constellation d’agents de code »</span></span></span><span class="vs">Blog du Modérateur <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<p class="vtopic" aria-label="Generative AI for developers"><span class="vw" data-k="0">Generative</span> <span class="vw" data-k="1">AI</span> <span class="vw" data-k="2">for</span> <span class="vw" data-k="3">developers</span> </p>
+<p class="vwhy">I follow how AI tools that write, test and secure code are evolving, and what they change about the developer’s job. A topic I started exploring with my AI market benchmark.</p>
+<ul class="vlist" data-feed="ia">
+<li class="vr" data-k="0"><a href="https://blog.jetbrains.com/research/2026/08/how-much-code-do-developers-really-let-agents-write/" class="va" target="_blank" rel="noopener"><span class="vd">Aug 2026</span><span class="vt"><span class="rl"><span>How much code do developers really let agents write?</span><span aria-hidden="true">How much code do developers really let agents write?</span></span></span><span class="vs">JetBrains Research <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="1"><a href="https://stackoverflow.blog/2026/05/27/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work" class="va" target="_blank" rel="noopener"><span class="vd">May 2026</span><span class="vt"><span class="rl"><span>Agents on a leash: agentic AI remains mostly monitored at work</span><span aria-hidden="true">Agents on a leash: agentic AI remains mostly monitored at work</span></span></span><span class="vs">Stack Overflow <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="2"><a href="https://www.sonarsource.com/blog/state-of-code-developer-survey-report-the-current-reality-of-ai-coding/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>State of Code developer survey: the current reality of AI coding</span><span aria-hidden="true">State of Code developer survey: the current reality of AI coding</span></span></span><span class="vs">Sonar <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="3"><a href="https://sdtimes.com/ai-coding-assistants/ai-coding-tools-in-mid-2026-high-adoption-low-trust-and-what-it-means-for-developers/" class="va" target="_blank" rel="noopener"><span class="vd">2026</span><span class="vt"><span class="rl"><span>AI coding tools in mid-2026: high adoption, low trust</span><span aria-hidden="true">AI coding tools in mid-2026: high adoption, low trust</span></span></span><span class="vs">SD Times <span class="varr" aria-hidden="true">↗</span></span></a></li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="veille2" class="veille">
+<div class="vstage">
+<h2 class="label">Tech watch · 2/2</h2>
+<p class="vupd" data-upd="secu"></p>
+<p class="vghost" aria-hidden="true">Security · Security ·</p>
+<div class="vin">
+<p class="vtopic" aria-label="Web application security"><span class="vw" data-k="0">Web</span> <span class="vw" data-k="1">application</span> <span class="vw" data-k="2">security</span> </p>
+<p class="vwhy">I follow the vulnerabilities, attacks and best practices that affect the websites and APIs I build: knowing how an application gets attacked is knowing how to code it properly.</p>
+<ul class="vlist" data-feed="secu">
+<li class="vr" data-k="0"><a href="https://blog.qualys.com/qualys-insights/2026/06/15/what-changed-in-owasp-top-10-2025-and-recommendations-for-each-category" class="va" target="_blank" rel="noopener"><span class="vd">Jun 2026</span><span class="vt"><span class="rl"><span>What changed in OWASP Top 10 2025, and recommendations for each category</span><span aria-hidden="true">What changed in OWASP Top 10 2025, and recommendations for each category</span></span></span><span class="vs">Qualys <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="1"><a href="https://semgrep.dev/blog/2026/owasp-top-10-2025-whats-new" class="va" target="_blank" rel="noopener"><span class="vd">Feb 2026</span><span class="vt"><span class="rl"><span>OWASP Top 10 2025: what’s new</span><span aria-hidden="true">OWASP Top 10 2025: what’s new</span></span></span><span class="vs">Semgrep <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="2"><a href="https://about.gitlab.com/blog/2025-owasp-top-10-whats-changed-and-why-it-matters/" class="va" target="_blank" rel="noopener"><span class="vd">Jan 2026</span><span class="vt"><span class="rl"><span>OWASP Top 10 2025: what’s changed and why it matters</span><span aria-hidden="true">OWASP Top 10 2025: what’s changed and why it matters</span></span></span><span class="vs">GitLab <span class="varr" aria-hidden="true">↗</span></span></a></li>
+<li class="vr" data-k="3"><a href="https://owasp.org/Top10/2025/0x00_2025-Introduction" class="va" target="_blank" rel="noopener"><span class="vd">2025</span><span class="vt"><span class="rl"><span>Introducing the OWASP Top 10:2025</span><span aria-hidden="true">Introducing the OWASP Top 10:2025</span></span></span><span class="vs">OWASP <span class="varr" aria-hidden="true">↗</span></span></a></li>
 </ul>
 </div>
 </div>
@@ -207,11 +231,11 @@
 <ul class="clinks">
 <li style="--i:1"><a href="#"><span class="rl"><span>LinkedIn</span><span aria-hidden="true">LinkedIn</span></span></a></li>
 <li style="--i:2"><a href="#"><span class="rl"><span>GitHub</span><span aria-hidden="true">GitHub</span></span></a></li>
-<li style="--i:3"><a href="#"><span class="rl"><span>Mon CV</span><span aria-hidden="true">Mon CV</span></span></a></li>
+<li style="--i:3"><a href="#"><span class="rl"><span>Resume</span><span aria-hidden="true">Resume</span></span></a></li>
 </ul>
 </div>
-<p class="cbig" aria-label="Écrivez-moi"><span class="cfit" aria-hidden="true">Écrivez-moi<span class="cbl"></span></span></p>
-<p class="cfoot"><span>© 2026 Leslie Plasseraud</span><span>BTS SIO option SLAM · Paris</span></p>
+<p class="cbig" aria-label="Get in touch"><span class="cfit" aria-hidden="true"><span class="c" style="--j:0">G</span><span class="c" style="--j:1">e</span><span class="c" style="--j:2">t</span><span class="c" style="--j:3">&nbsp;</span><span class="c" style="--j:4">i</span><span class="c" style="--j:5">n</span><span class="c" style="--j:6">&nbsp;</span><span class="c" style="--j:7">t</span><span class="c" style="--j:8">o</span><span class="c" style="--j:9">u</span><span class="c" style="--j:10">c</span><span class="c" style="--j:11">h</span><span class="cbl"></span></span></p>
+<p class="cfoot"><span>© 2026 Leslie Plasseraud</span><span>BTS SIO (SLAM) · Paris</span></p>
 </section>
   </main>
 
