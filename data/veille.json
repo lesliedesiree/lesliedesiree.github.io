@@ -1,0 +1,57 @@
+{
+  "updated": "2026-12-11T10:10:28.990154+00:00",
+  "veilles": {
+    "ia": [
+      {
+        "title": "Update on the May 2026 GitHub security incident",
+        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+        "source": "GitHub Blog",
+        "date": "2026-12-10T22:01:44+00:00"
+      },
+      {
+        "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+        "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+        "source": "Stack Overflow",
+        "date": "2026-12-10T18:00:00+00:00"
+      },
+      {
+        "title": "Cloudflare Lets Websites Expose a Search Endpoint for AI Agents",
+        "url": "https://www.infoq.com/news/2026/12/cloudflare-search-for-agents/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-10T08:29:00+00:00"
+      },
+      {
+        "title": "GitHub availability report: November 2026",
+        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+        "source": "GitHub Blog",
+        "date": "2026-12-10T01:36:41+00:00"
+      }
+    ],
+    "secu": [
+      {
+        "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+        "source": "BleepingComputer",
+        "date": "2026-12-11T09:34:17+00:00"
+      },
+      {
+        "title": "Microsoft confirms Windows Hello issues after December updates",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+        "source": "BleepingComputer",
+        "date": "2026-12-11T08:23:15+00:00"
+      },
+      {
+        "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
+        "url": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+        "source": "The Hacker News",
+        "date": "2026-12-11T08:13:21+00:00"
+      },
+      {
+        "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
+        "url": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+        "source": "The Hacker News",
+        "date": "2026-12-11T07:19:57+00:00"
+      }
+    ]
+  }
+}
