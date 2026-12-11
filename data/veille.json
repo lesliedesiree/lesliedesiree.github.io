@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-11T10:10:28.990154+00:00",
+  "updated": "2026-12-11T10:11:39.989037+00:00",
   "veilles": {
     "ia": [
-      {
-        "title": "Update on the May 2026 GitHub security incident",
-        "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-        "source": "GitHub Blog",
-        "date": "2026-12-10T22:01:44+00:00"
-      },
       {
         "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
         "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
@@ -21,10 +15,16 @@
         "date": "2026-12-10T08:29:00+00:00"
       },
       {
-        "title": "GitHub availability report: November 2026",
-        "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-        "source": "GitHub Blog",
-        "date": "2026-12-10T01:36:41+00:00"
+        "title": "Introducing Kite: An AI Agent in Slack That Works the Way Your Team Does",
+        "url": "https://blog.jetbrains.com/air/2026/12/air-kite-agent/",
+        "source": "JetBrains",
+        "date": "2026-12-09T10:52:13+00:00"
+      },
+      {
+        "title": "The Review Work Behind AI Contributions to Open Source: Rust LLM policy",
+        "url": "https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/",
+        "source": "JetBrains",
+        "date": "2026-12-09T09:44:36+00:00"
       }
     ],
     "secu": [
