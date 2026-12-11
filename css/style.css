@@ -168,6 +168,9 @@ body {
 .card-txt { position: absolute; left: 28px; right: 28px; bottom: 30px; color: #fff; }
 .card-kind { margin: 0; font: 600 12px/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
 .card-title { margin: 10px 0 0; font: 700 clamp(28px, 8vw, 38px)/1.02 var(--font-body); letter-spacing: -.02em; }
+.card-go { margin: 14px 0 0; font: 600 12px/1.2 var(--font-body); letter-spacing: .08em; text-transform: uppercase; }
+.card-link { position: absolute; inset: 0; z-index: 2; border-radius: inherit; }
+.card-link:focus-visible { outline: 2px solid #fff; outline-offset: -8px; }
 .g0 { background: radial-gradient(110% 80% at 8% 0%, #FFFFFF 0%, transparent 60%), radial-gradient(90% 70% at 100% 100%, #0A0A0A 0%, transparent 58%), linear-gradient(165deg, #8C8C88 0%, #2A2A2A 72%); }
 .g1 { background: radial-gradient(110% 80% at 8% 0%, #E8E8E4 0%, transparent 60%), radial-gradient(90% 70% at 100% 100%, #BDBDB8 0%, transparent 58%), linear-gradient(165deg, #6B6B67 0%, #1E1E1E 72%); }
 .g2 { background: radial-gradient(110% 80% at 8% 0%, #D6D6D2 0%, transparent 60%), radial-gradient(90% 70% at 100% 100%, #F5F5F2 0%, transparent 58%), linear-gradient(165deg, #4A4A47 0%, #121212 72%); }
