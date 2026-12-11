@@ -1,0 +1,28 @@
+name: Mise à jour des veilles
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # tous les jours vers 6 h (heure de Paris)
+  workflow_dispatch:        # bouton « Run workflow » pour lancer à la main
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Récupérer les derniers articles
+        run: python3 scripts/veille.py
+      - name: Enregistrer s'il y a du nouveau
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/veille.json
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau."
+          else
+            git commit -m "Veille : mise à jour automatique"
+            git push
+          fi
