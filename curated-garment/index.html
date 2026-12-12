@@ -214,7 +214,7 @@ body{background:
 /* Focus, after the reference: the photograph nearest the centre grows to full size, its neighbours settle back
    and their captions fade — square corners, each photo keeps its own size and proportions */
 .item{--f:0}
-.item .ph{scale:calc(.975 + .025 * var(--f));transition:scale 1.8s cubic-bezier(.25,.6,.25,1);transform-origin:50% 50%}
+.item .ph{scale:calc(.975 + .025 * var(--f));transform-origin:50% 50%}
 .item.top .ph{transform-origin:50% 0}.item.low .ph{transform-origin:50% 100%}
 .item figcaption{opacity:calc(.75 + .25 * var(--f));transition:opacity 1.3s ease}
 .track::after{content:"";flex:0 0 max(0px,calc(50vw - 260px))}
