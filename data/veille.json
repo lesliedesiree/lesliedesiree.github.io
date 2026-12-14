@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:19:10.273510+00:00",
+  "updated": "2026-12-14T07:19:06.242016+00:00",
   "veilles": {
     "ia": [
       {
@@ -29,6 +29,12 @@
     ],
     "secu": [
       {
+        "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+        "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+        "source": "BleepingComputer",
+        "date": "2026-12-13T15:26:13+00:00"
+      },
+      {
         "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
         "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
         "source": "The Hacker News",
@@ -45,12 +51,6 @@
         "url": "https://portswigger.net/research/pwned-as-intended",
         "source": "PortSwigger Research",
         "date": "2026-12-12T17:00:00+00:00"
-      },
-      {
-        "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-        "source": "BleepingComputer",
-        "date": "2026-12-12T15:16:54+00:00"
       }
     ]
   }
