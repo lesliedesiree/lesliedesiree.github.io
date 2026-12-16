@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-16T01:18:03.671880+00:00",
+  "updated": "2026-12-16T16:02:22.087494+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
+        "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-16T14:56:00+00:00"
+      },
+      {
+        "title": "Does Mixing AI Providers Improve Code Review?",
+        "url": "https://blog.jetbrains.com/research/2026/12/multi-code-review/",
+        "source": "JetBrains",
+        "date": "2026-12-16T13:30:55+00:00"
+      },
+      {
+        "title": "Presentation: Reliable Retrieval for Production AI Systems",
+        "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-16T11:00:00+00:00"
+      },
       {
         "title": "How Kotlin developers are using AI today",
         "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
         "source": "JetBrains",
         "date": "2026-12-15T17:57:42+00:00"
-      },
-      {
-        "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-        "source": "GitHub Blog",
-        "date": "2026-12-15T16:00:00+00:00"
-      },
-      {
-        "title": "Why Won’t This HoverBot Follow the Player? Let Rider Set up an AI Agent to Find out",
-        "url": "https://blog.jetbrains.com/dotnet/2026/12/14/why-won-t-this-hoverbot-follow-the-player-let-rider-set-up-an-ai-agent-to-find-out/",
-        "source": "JetBrains",
-        "date": "2026-12-14T18:00:09+00:00"
-      },
-      {
-        "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
-        "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-14T17:20:00+00:00"
       }
     ],
     "secu": [
       {
-        "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-        "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
         "source": "BleepingComputer",
-        "date": "2026-12-15T20:53:52+00:00"
+        "date": "2026-12-16T15:28:51+00:00"
       },
       {
-        "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-        "url": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+        "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
         "source": "BleepingComputer",
-        "date": "2026-12-15T20:00:03+00:00"
+        "date": "2026-12-16T15:00:10+00:00"
       },
       {
-        "title": "Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs",
-        "url": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html",
+        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
         "source": "The Hacker News",
-        "date": "2026-12-15T16:22:43+00:00"
+        "date": "2026-12-16T12:54:08+00:00"
       },
       {
-        "title": "Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC",
-        "url": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html",
+        "title": "Rebuild the planet",
+        "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
         "source": "The Hacker News",
-        "date": "2026-12-15T16:10:25+00:00"
+        "date": "2026-12-16T11:46:04+00:00"
       }
     ]
   }
