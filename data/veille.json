@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-16T16:02:22.087494+00:00",
+  "updated": "2026-12-17T11:44:20.697577+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "How to use evals to make GitHub Copilot more effective",
+        "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
+        "source": "GitHub Blog",
+        "date": "2026-12-16T17:31:44+00:00"
+      },
       {
         "title": "Github Introduces Agent Host Protocol for Cross-Device AI Agent Sessions",
         "url": "https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -19,38 +25,32 @@
         "url": "https://www.infoq.com/presentations/production-rag-retrieval-architecture-evals/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
         "source": "InfoQ",
         "date": "2026-12-16T11:00:00+00:00"
-      },
-      {
-        "title": "How Kotlin developers are using AI today",
-        "url": "https://blog.jetbrains.com/kotlin/2026/12/how-kotlin-developers-are-using-ai-today/",
-        "source": "JetBrains",
-        "date": "2026-12-15T17:57:42+00:00"
       }
     ],
     "secu": [
       {
-        "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+        "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
         "source": "BleepingComputer",
-        "date": "2026-12-16T15:28:51+00:00"
+        "date": "2026-12-17T11:19:46+00:00"
       },
       {
-        "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-        "url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+        "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
         "source": "BleepingComputer",
-        "date": "2026-12-16T15:00:10+00:00"
+        "date": "2026-12-17T10:00:00+00:00"
       },
       {
-        "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-        "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+        "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+        "url": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
         "source": "The Hacker News",
-        "date": "2026-12-16T12:54:08+00:00"
+        "date": "2026-12-17T08:47:35+00:00"
       },
       {
-        "title": "Rebuild the planet",
-        "url": "https://thehackernews.com/2026/12/rebuild-planet.html",
+        "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+        "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html",
         "source": "The Hacker News",
-        "date": "2026-12-16T11:46:04+00:00"
+        "date": "2026-12-17T08:36:28+00:00"
       }
     ]
   }
