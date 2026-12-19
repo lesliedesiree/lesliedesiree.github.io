@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://leslie-plasseraud.vercel.app/sitemap.xml
