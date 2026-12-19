@@ -275,7 +275,9 @@ function scrollSections(root, reduced) {
         rptr.style.transform = `translateY(${(p * rticks.clientHeight - 0.5 * rptr.offsetHeight).toFixed(1)}px)`;
         rnum.textContent = Math.round(p * 100);
       }
-      ruler.classList.toggle('on', window.scrollY > vh * 0.5 && !menu.classList.contains('open'));
+      // Masqué quand le grand texte « Get in touch » arrive à sa hauteur (pas de chevauchement)
+      const clash = cfit.getBoundingClientRect().top < ruler.getBoundingClientRect().bottom + 24;
+      ruler.classList.toggle('on', window.scrollY > vh * 0.5 && !menu.classList.contains('open') && !clash);
     }
 
     // Navigation lisible
