@@ -114,6 +114,19 @@ address { font-style: normal; }
 .info-small { color: var(--mute); font-size: 13px; margin-top: 12px; }
 .copyright { margin-top: 56px; }
 
+/* Mentions légales : un lien discret ; le texte apparaît au survol, au clavier ou au clic */
+.legal-toggle { color: inherit; font: inherit; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color .2s; }
+.legal:hover .legal-toggle, .legal-toggle:focus-visible, .legal.is-open .legal-toggle { text-decoration-color: currentColor; }
+.legal-text {
+  max-width: 760px; max-height: 0; overflow: hidden; opacity: 0;
+  color: var(--mute); font-size: 12px; line-height: 1.55;
+  transition: max-height .5s ease, opacity .35s ease, margin-top .35s ease;
+}
+.legal-text p { margin-bottom: 8px; }
+.legal-text strong { font-weight: 400; color: var(--ink); margin-right: 6px; }
+.legal-text a { color: inherit; }
+.legal:hover .legal-text, .legal:focus-within .legal-text, .legal.is-open .legal-text { max-height: 600px; opacity: 1; margin-top: 12px; }
+
 html.js, html.js body { height: 100%; }
 html.js body { overflow: hidden; }
 
@@ -238,7 +251,7 @@ html.loaded .loader { display: none; }
 @media (prefers-reduced-motion: reduce) {
   html.js .loader { animation-delay: .2s; animation-duration: .2s; }
   .loader-logo { animation: none; clip-path: none; }
-  html.js .item, html.js .item.is-active, html.js .info { transition-duration: .01s; }
+  html.js .item, html.js .item.is-active, html.js .info, .legal-text { transition-duration: .01s; }
 }
 
 /* Desktop: photo nearly touches the top; header floats over the side margins */

@@ -164,6 +164,16 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (total) total.textContent = pad(items.length);
   document.querySelector('.year').textContent = new Date().getFullYear();
+
+  /* ---------- Mentions légales : au clic (utile sur mobile, sans survol) ---------- */
+  const legal = document.querySelector('.legal');
+  const legalBtn = document.querySelector('.legal-toggle');
+  if (legal && legalBtn) {
+    legalBtn.addEventListener('click', () => {
+      const open = legal.classList.toggle('is-open');
+      legalBtn.setAttribute('aria-expanded', String(open));
+    });
+  }
   window.addEventListener('hashchange', fromHash);
   fromHash();
 });
