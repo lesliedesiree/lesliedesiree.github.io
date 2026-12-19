@@ -118,11 +118,12 @@ address { font-style: normal; }
 .legal-toggle { color: inherit; font: inherit; text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 3px; transition: text-decoration-color .2s; }
 .legal:hover .legal-toggle, .legal-toggle:focus-visible, .legal.is-open .legal-toggle { text-decoration-color: currentColor; }
 .legal-text {
-  max-width: 760px; max-height: 0; overflow: hidden; opacity: 0;
+  max-height: 0; overflow: hidden; opacity: 0;
   color: var(--mute); font-size: 12px; line-height: 1.55;
   transition: max-height .5s ease, opacity .35s ease, margin-top .35s ease;
 }
-.legal-text p { margin-bottom: 8px; }
+.legal-text p { display: inline; margin: 0; }   /* tout sur la même ligne */
+.legal-text p + p::before { content: "·"; margin: 0 10px; }
 .legal-text strong { font-weight: 400; color: var(--ink); margin-right: 6px; }
 .legal-text a { color: inherit; }
 .legal:hover .legal-text, .legal:focus-within .legal-text, .legal.is-open .legal-text { max-height: 600px; opacity: 1; margin-top: 12px; }
