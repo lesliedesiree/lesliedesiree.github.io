@@ -289,3 +289,88 @@ function scrollSections(root, reduced) {
   };
   requestAnimationFrame(loop);
 })();
+
+/* ---------- Indicateur de défilement : navigation ----------
+   - glisser la barre (ou cliquer dessus) pour avancer rapidement dans la page ;
+   - un repère par section du menu ; leurs noms apparaissent au survol et sont cliquables. */
+(() => {
+  const ruler = document.getElementById('ruler');
+  const track = document.getElementById('rticks');
+  if (!ruler || !track) return;
+  const se = document.scrollingElement || document.documentElement;
+  const maxScroll = () => Math.max(1, se.scrollHeight - window.innerHeight);
+
+  // Repères : les sections du menu principal
+  const items = [...document.querySelectorAll('#menu .mi')].map((a) => {
+    const sec = document.querySelector(a.getAttribute('href'));
+    const name = (a.querySelector('.rl > span') || a).textContent.trim();
+    if (!sec) return null;
+    const mk = document.createElement('span');
+    mk.className = 'rmk';
+    const lab = document.createElement('a');
+    lab.className = 'rlab';
+    lab.href = a.getAttribute('href');
+    lab.textContent = name;
+    lab.addEventListener('pointerdown', (e) => e.stopPropagation());
+    lab.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: sec.offsetTop, behavior: 'smooth' });
+    });
+    ruler.append(mk, lab);
+    return { sec, mk, lab };
+  }).filter(Boolean);
+
+  const place = () => {
+    const h = track.clientHeight;
+    const max = maxScroll();
+    let last = -Infinity;
+    items.forEach((it) => {
+      const y = Math.min(1, it.sec.offsetTop / max) * h;
+      it.mk.style.top = y.toFixed(1) + 'px';
+      // les noms ne se chevauchent pas : au moins 24 px entre deux
+      const ly = Math.max(y, last + 24);
+      it.lab.style.top = ly.toFixed(1) + 'px';
+      last = ly;
+    });
+  };
+  place();
+  window.addEventListener('resize', place);
+  window.addEventListener('load', place);
+  if (document.fonts) document.fonts.ready.then(place);
+
+  // Section en cours (repère et nom mis en avant)
+  let cur = -1;
+  const mark = () => {
+    const y = window.scrollY + window.innerHeight * 0.4;
+    let k = -1;
+    items.forEach((it, i) => { if (it.sec.offsetTop <= y) k = i; });
+    if (k !== cur) {
+      items.forEach((it, i) => { it.mk.classList.toggle('cur', i === k); it.lab.classList.toggle('cur', i === k); });
+      cur = k;
+    }
+  };
+  window.addEventListener('scroll', mark, { passive: true });
+  mark();
+
+  // Glisser / cliquer : la position verticale sur la barre = la position dans la page
+  const jump = (clientY) => {
+    const r = track.getBoundingClientRect();
+    const p = Math.max(0, Math.min(1, (clientY - r.top) / r.height));
+    window.scrollTo({ top: p * maxScroll(), behavior: 'instant' });
+  };
+  ruler.addEventListener('pointerdown', (e) => {
+    if (!ruler.classList.contains('on')) return;
+    e.preventDefault();
+    ruler.setPointerCapture(e.pointerId);
+    ruler.classList.add('drag');
+    jump(e.clientY);
+  });
+  ruler.addEventListener('pointermove', (e) => { if (ruler.classList.contains('drag')) jump(e.clientY); });
+  const stop = (e) => {
+    if (!ruler.classList.contains('drag')) return;
+    ruler.classList.remove('drag');
+    if (ruler.hasPointerCapture(e.pointerId)) ruler.releasePointerCapture(e.pointerId);
+  };
+  ruler.addEventListener('pointerup', stop);
+  ruler.addEventListener('pointercancel', stop);
+})();
