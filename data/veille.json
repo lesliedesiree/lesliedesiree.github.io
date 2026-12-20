@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-19T10:50:35.292469+00:00",
+  "updated": "2026-12-20T10:53:49.104333+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+        "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-19T14:17:00+00:00"
+      },
       {
         "title": "Prompts aren't guardrails: securing AI agents at the API layer",
         "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
@@ -19,15 +25,21 @@
         "url": "https://stackoverflow.blog/2026/12/18/harnessing-the-cache/",
         "source": "Stack Overflow",
         "date": "2026-12-18T08:40:00+00:00"
-      },
-      {
-        "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-        "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-        "source": "GitHub Blog",
-        "date": "2026-12-17T23:34:10+00:00"
       }
     ],
     "secu": [
+      {
+        "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+        "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+        "source": "BleepingComputer",
+        "date": "2026-12-19T15:26:32+00:00"
+      },
+      {
+        "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+        "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+        "source": "BleepingComputer",
+        "date": "2026-12-19T15:17:34+00:00"
+      },
       {
         "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
         "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
@@ -39,18 +51,6 @@
         "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
         "source": "The Hacker News",
         "date": "2026-12-19T06:57:04+00:00"
-      },
-      {
-        "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-        "url": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-        "source": "BleepingComputer",
-        "date": "2026-12-18T22:41:27+00:00"
-      },
-      {
-        "title": "FreshBooks takes accounting platform offline after security threat",
-        "url": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-        "source": "BleepingComputer",
-        "date": "2026-12-18T21:11:31+00:00"
       }
     ]
   }
