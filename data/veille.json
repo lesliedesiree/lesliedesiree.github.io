@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-23T12:24:34.387529+00:00",
+  "updated": "2026-12-24T12:33:40.370047+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
+        "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-23T22:00:00+00:00"
+      },
+      {
+        "title": "Mind the gap: Closing the AI trust gap for developers",
+        "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+        "source": "Stack Overflow",
+        "date": "2026-12-23T16:59:22+00:00"
+      },
       {
         "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
         "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -13,44 +25,32 @@
         "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
         "source": "GitHub Blog",
         "date": "2026-12-22T16:00:00+00:00"
-      },
-      {
-        "title": "Coding agents are giving everyone decision fatigue",
-        "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
-        "source": "Stack Overflow",
-        "date": "2026-12-22T15:14:37+00:00"
-      },
-      {
-        "title": "Datalore 2026.5: Agentic AI Chats, Data Apps, SharePoint and OneDrive Integration, and More",
-        "url": "https://blog.jetbrains.com/datalore/2026/12/22/datalore-2026-5/",
-        "source": "JetBrains",
-        "date": "2026-12-22T14:06:20+00:00"
       }
     ],
     "secu": [
       {
-        "title": "Why Helpdesk Verification Has to Work Both Ways",
-        "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-        "source": "The Hacker News",
-        "date": "2026-12-23T11:43:04+00:00"
-      },
-      {
-        "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-        "url": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-        "source": "The Hacker News",
-        "date": "2026-12-23T11:41:17+00:00"
-      },
-      {
-        "title": "Financial services giant Voya discloses data breach affecting advisors",
-        "url": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
         "source": "BleepingComputer",
-        "date": "2026-12-23T10:40:05+00:00"
+        "date": "2026-12-24T10:50:25+00:00"
       },
       {
-        "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+        "title": "MongoDB warns of critical flaw enabling admin password resets",
+        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
         "source": "BleepingComputer",
-        "date": "2026-12-23T09:34:17+00:00"
+        "date": "2026-12-24T09:49:51+00:00"
+      },
+      {
+        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "source": "The Hacker News",
+        "date": "2026-12-24T09:24:19+00:00"
+      },
+      {
+        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "source": "The Hacker News",
+        "date": "2026-12-24T09:24:16+00:00"
       }
     ]
   }
