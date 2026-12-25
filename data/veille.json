@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-24T12:33:40.370047+00:00",
+  "updated": "2026-12-25T12:19:22.845032+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
+        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-25T06:06:00+00:00"
+      },
+      {
+        "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+        "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+        "source": "Stack Overflow",
+        "date": "2026-12-24T16:20:18+00:00"
+      },
       {
         "title": "QCon AI NY 2026: From One Agent to a Software Factory: Scaling AI Coding Agents Across Your Org",
         "url": "https://www.infoq.com/news/2026/12/databricks-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -13,44 +25,32 @@
         "url": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
         "source": "Stack Overflow",
         "date": "2026-12-23T16:59:22+00:00"
-      },
-      {
-        "title": "Article: Your Evals Are Lying to You: Debugging LLM-as-Judge and RAG Evaluations Before Wrong Answers Ship",
-        "url": "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-23T09:00:00+00:00"
-      },
-      {
-        "title": "What if your data analytics agent can learn in between requests?",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-        "source": "GitHub Blog",
-        "date": "2026-12-22T16:00:00+00:00"
       }
     ],
     "secu": [
       {
-        "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-        "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-        "source": "BleepingComputer",
-        "date": "2026-12-24T10:50:25+00:00"
-      },
-      {
-        "title": "MongoDB warns of critical flaw enabling admin password resets",
-        "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-        "source": "BleepingComputer",
-        "date": "2026-12-24T09:49:51+00:00"
-      },
-      {
-        "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-        "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+        "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+        "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
         "source": "The Hacker News",
-        "date": "2026-12-24T09:24:19+00:00"
+        "date": "2026-12-25T10:01:01+00:00"
       },
       {
-        "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-        "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+        "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+        "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
         "source": "The Hacker News",
-        "date": "2026-12-24T09:24:16+00:00"
+        "date": "2026-12-25T09:15:38+00:00"
+      },
+      {
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "source": "BleepingComputer",
+        "date": "2026-12-24T20:35:45+00:00"
+      },
+      {
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "source": "BleepingComputer",
+        "date": "2026-12-24T14:00:43+00:00"
       }
     ]
   }
