@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-28T14:26:44.930150+00:00",
+  "updated": "2026-12-29T13:37:33.695672+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
+        "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-29T11:00:00+00:00"
+      },
+      {
+        "title": "What about Bob? The coding agent with governance baked in",
+        "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+        "source": "Stack Overflow",
+        "date": "2026-12-29T05:40:00+00:00"
+      },
       {
         "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
         "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -13,44 +25,32 @@
         "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
         "source": "Stack Overflow",
         "date": "2026-12-25T15:00:00+00:00"
-      },
-      {
-        "title": "Hardwood 1.1 Evolves the AI-Native Parquet Reader Into a Parallel Writer for Local and S3 Storage",
-        "url": "https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-25T06:06:00+00:00"
-      },
-      {
-        "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
-        "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
-        "source": "Stack Overflow",
-        "date": "2026-12-24T16:20:18+00:00"
       }
     ],
     "secu": [
       {
-        "title": "Microsoft Teams now lets admins block custom file extensions",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-        "source": "BleepingComputer",
-        "date": "2026-12-28T13:28:56+00:00"
-      },
-      {
-        "title": "Academic publishing giant Springer Nature hit by cyberattack",
-        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-        "source": "BleepingComputer",
-        "date": "2026-12-28T12:23:41+00:00"
-      },
-      {
-        "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-        "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
         "source": "The Hacker News",
-        "date": "2026-12-28T05:46:55+00:00"
+        "date": "2026-12-29T12:46:39+00:00"
       },
       {
-        "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-        "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
         "source": "The Hacker News",
-        "date": "2026-12-28T04:34:56+00:00"
+        "date": "2026-12-29T12:31:15+00:00"
+      },
+      {
+        "title": "Red Hat takes Ansible Galaxy offline following security breach",
+        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "source": "BleepingComputer",
+        "date": "2026-12-29T12:28:42+00:00"
+      },
+      {
+        "title": "Microsoft Defender fails to block malicious sites on iPhones",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "source": "BleepingComputer",
+        "date": "2026-12-29T10:56:50+00:00"
       }
     ]
   }
