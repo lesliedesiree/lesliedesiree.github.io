@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-29T13:37:33.695672+00:00",
+  "updated": "2026-12-30T12:54:39.923395+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "QCon AI New York 2026: The Future of the Engineering Org",
+        "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-29T18:06:00+00:00"
+      },
+      {
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "source": "GitHub Blog",
+        "date": "2026-12-29T16:00:00+00:00"
+      },
       {
         "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
         "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -13,44 +25,32 @@
         "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
         "source": "Stack Overflow",
         "date": "2026-12-29T05:40:00+00:00"
-      },
-      {
-        "title": "Netflix at QCon AI NY 2026: One Infrastructure, Every Model",
-        "url": "https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-26T20:19:00+00:00"
-      },
-      {
-        "title": "AI is becoming a second brain at the expense of your first one",
-        "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-        "source": "Stack Overflow",
-        "date": "2026-12-25T15:00:00+00:00"
       }
     ],
     "secu": [
       {
-        "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
-        "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-        "source": "The Hacker News",
-        "date": "2026-12-29T12:46:39+00:00"
-      },
-      {
-        "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
-        "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
-        "source": "The Hacker News",
-        "date": "2026-12-29T12:31:15+00:00"
-      },
-      {
-        "title": "Red Hat takes Ansible Galaxy offline following security breach",
-        "url": "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
         "source": "BleepingComputer",
-        "date": "2026-12-29T12:28:42+00:00"
+        "date": "2026-12-30T12:51:52+00:00"
       },
       {
-        "title": "Microsoft Defender fails to block malicious sites on iPhones",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "source": "The Hacker News",
+        "date": "2026-12-30T11:42:48+00:00"
+      },
+      {
+        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
         "source": "BleepingComputer",
-        "date": "2026-12-29T10:56:50+00:00"
+        "date": "2026-12-30T09:16:32+00:00"
+      },
+      {
+        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "source": "The Hacker News",
+        "date": "2026-12-30T07:57:59+00:00"
       }
     ]
   }
