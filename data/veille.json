@@ -1,56 +1,56 @@
 {
-  "updated": "2026-12-30T12:54:39.923395+00:00",
+  "updated": "2026-12-31T13:12:54.901745+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+        "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-31T12:00:00+00:00"
+      },
+      {
+        "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+        "source": "GitHub Blog",
+        "date": "2026-12-30T16:00:00+00:00"
+      },
+      {
+        "title": "Building shared coding guidelines for AI (and people too)",
+        "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
+        "source": "Stack Overflow",
+        "date": "2026-12-30T15:00:00+00:00"
+      },
       {
         "title": "QCon AI New York 2026: The Future of the Engineering Org",
         "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
         "source": "InfoQ",
         "date": "2026-12-29T18:06:00+00:00"
-      },
-      {
-        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-        "source": "GitHub Blog",
-        "date": "2026-12-29T16:00:00+00:00"
-      },
-      {
-        "title": "Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search",
-        "url": "https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-29T11:00:00+00:00"
-      },
-      {
-        "title": "What about Bob? The coding agent with governance baked in",
-        "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
-        "source": "Stack Overflow",
-        "date": "2026-12-29T05:40:00+00:00"
       }
     ],
     "secu": [
       {
-        "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-        "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-        "source": "BleepingComputer",
-        "date": "2026-12-30T12:51:52+00:00"
-      },
-      {
-        "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-        "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
         "source": "The Hacker News",
-        "date": "2026-12-30T11:42:48+00:00"
+        "date": "2026-12-31T11:54:01+00:00"
       },
       {
-        "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-        "source": "BleepingComputer",
-        "date": "2026-12-30T09:16:32+00:00"
-      },
-      {
-        "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-        "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
         "source": "The Hacker News",
-        "date": "2026-12-30T07:57:59+00:00"
+        "date": "2026-12-31T08:51:31+00:00"
+      },
+      {
+        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "source": "BleepingComputer",
+        "date": "2026-12-31T08:15:23+00:00"
+      },
+      {
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "source": "BleepingComputer",
+        "date": "2026-12-30T22:47:28+00:00"
       }
     ]
   }
