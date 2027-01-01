@@ -1,7 +1,19 @@
 {
-  "updated": "2026-12-31T13:12:54.901745+00:00",
+  "updated": "2027-01-01T13:44:06.938024+00:00",
   "veilles": {
     "ia": [
+      {
+        "title": "Why demand for code is infinite: How AI creates more developer jobs",
+        "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+        "source": "Stack Overflow",
+        "date": "2026-12-31T15:00:00+00:00"
+      },
+      {
+        "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+        "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
+        "source": "InfoQ",
+        "date": "2026-12-31T15:00:00+00:00"
+      },
       {
         "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
         "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
@@ -13,44 +25,32 @@
         "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
         "source": "GitHub Blog",
         "date": "2026-12-30T16:00:00+00:00"
-      },
-      {
-        "title": "Building shared coding guidelines for AI (and people too)",
-        "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
-        "source": "Stack Overflow",
-        "date": "2026-12-30T15:00:00+00:00"
-      },
-      {
-        "title": "QCon AI New York 2026: The Future of the Engineering Org",
-        "url": "https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=AI%2C+ML+%26+Data+Engineering",
-        "source": "InfoQ",
-        "date": "2026-12-29T18:06:00+00:00"
       }
     ],
     "secu": [
       {
-        "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-        "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-        "source": "The Hacker News",
-        "date": "2026-12-31T11:54:01+00:00"
-      },
-      {
-        "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-        "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-        "source": "The Hacker News",
-        "date": "2026-12-31T08:51:31+00:00"
-      },
-      {
-        "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
         "source": "BleepingComputer",
-        "date": "2026-12-31T08:15:23+00:00"
+        "date": "2027-01-01T13:31:39+00:00"
       },
       {
-        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+        "url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+        "source": "The Hacker News",
+        "date": "2027-01-01T11:30:00+00:00"
+      },
+      {
+        "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+        "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+        "source": "The Hacker News",
+        "date": "2027-01-01T11:20:28+00:00"
+      },
+      {
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
         "source": "BleepingComputer",
-        "date": "2026-12-30T22:47:28+00:00"
+        "date": "2026-12-31T20:56:54+00:00"
       }
     ]
   }
